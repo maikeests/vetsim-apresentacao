@@ -1,5 +1,11 @@
 # VetSim — página institucional
 
-Página pública de apresentação do VetSim, separada do simulador. O simulador continua privado e não é publicado por este repositório.
+Página estática de apresentação do VetSim, separada do simulador. O simulador continua privado e não é publicado por este repositório.
 
-Abra `index.html` ou acesse o link do GitHub Pages.
+O arquivo `index.html` é autocontido (CSS e imagens embutidos). Para visualizar sem baixar, use o link do htmlpreview:
+
+`https://htmlpreview.github.io/?https://raw.githubusercontent.com/maikeests/vetsim-apresentacao/main/index.html`
+
+Se o GitHub Pages for ativado em **Settings → Pages** (branch `main`, pasta `/`), o endereço passa a ser:
+
+`https://maikeests.github.io/vetsim-apresentacao/`
