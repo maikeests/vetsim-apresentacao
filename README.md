@@ -2,7 +2,11 @@
 
 Página estática de apresentação do VetSim, separada do simulador. O simulador continua privado e não é publicado por este repositório.
 
-O arquivo `index.html` é autocontido (CSS e imagens embutidos). Para visualizar sem baixar, use o link do htmlpreview:
+O arquivo `index.html` é autocontido (CSS e imagens embutidos). Para visualizar sem baixar, use o link curto:
+
+`https://is.gd/vetsim_apresentacao`
+
+Ou o link completo do htmlpreview:
 
 `https://htmlpreview.github.io/?https://raw.githubusercontent.com/maikeests/vetsim-apresentacao/main/index.html`
 
